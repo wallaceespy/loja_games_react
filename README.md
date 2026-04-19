@@ -100,4 +100,4 @@ Este projeto está sob a licença [MIT](LICENSE).
 
 ## 👤 Autor
 
-Feito  por **[Wallace]**  
+Feito  por **Wallace**  
